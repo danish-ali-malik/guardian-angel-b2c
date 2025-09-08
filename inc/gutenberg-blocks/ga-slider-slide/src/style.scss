@@ -1,0 +1,108 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-ga-ga-slider-slide {
+	background-color: #231f20;
+	color: #fff;
+	padding: 2px;
+
+	.wp-block-columns {
+		gap: 0;
+		height: 100%;
+
+		.content-block {
+			padding: 70px 86px 74px 75px;
+			flex-basis: 12.2%;
+			text-align: center;
+
+			h4 {
+				margin-bottom: 10px;
+			}
+
+			.wp-block-image,
+			.btn-block {
+				margin-top: 45px;
+			}
+
+			.btn-block {
+				gap: 0;
+
+				a {
+					font-size: 24px;
+					line-height: 1;
+					font-family: zuume-edge, sans-serif;
+					font-weight: bold;
+					padding: 8px 28.4px;
+					display: inline-block;
+					transition: 0.3s all ease-in-out;
+				}
+
+				.elite-btn {
+					a {
+						background: #d1d3d4;
+						color: #231f20;
+						border-radius: 6px 0 0 6px;
+
+						&:hover {
+							background: #414042;
+							color: #fff;
+						}
+					}
+				}
+
+				.micro-btn {
+					a {
+						background: #414042;
+						color: #fff;
+						border-radius: 0 6px 6px 0;
+
+						&:hover {
+							background: #d1d3d4;
+							color: #231f20;
+						}
+					}
+				}
+			}
+		}
+
+		.right-block {
+			position: relative;
+			flex-basis: 29.4%;
+
+			&::before {
+				content: url(https://guardianangeldevices.com/wp-content/uploads/2024/12/Rectangle-46.png);
+				position: absolute;
+				left: -1px;
+				z-index: 9;
+				height: 100%;
+			}
+
+			.wp-block-ga-ga-tooltip {
+				height: 100%;
+			}
+
+			.img-block {
+				height: 100%;
+
+				img {
+					width: 100%;
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.wp-block-ga-ga-slider-slide .wp-block-columns .right-block:before {
+		display: none;
+	}
+
+	.wp-block-ga-ga-slider-slide .wp-block-columns .right-block .img-block,
+	.wp-block-ga-ga-slider-slide .wp-block-columns .right-block .wp-block-ga-ga-tooltip {
+		height: auto;
+	}
+}

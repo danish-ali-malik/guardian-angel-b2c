@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 50 50">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #231f20;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M38.7,15.2H11.3c-.8,0-1.5-.7-1.5-1.5s.7-1.5,1.5-1.5h27.3c.8,0,1.5.7,1.5,1.5s-.7,1.5-1.5,1.5Z"/>
+  <path class="cls-1" d="M38.7,26.5H11.3c-.8,0-1.5-.7-1.5-1.5s.7-1.5,1.5-1.5h27.3c.8,0,1.5.7,1.5,1.5s-.7,1.5-1.5,1.5Z"/>
+  <path class="cls-1" d="M38.7,37.8H11.3c-.8,0-1.5-.7-1.5-1.5s.7-1.5,1.5-1.5h27.3c.8,0,1.5.7,1.5,1.5s-.7,1.5-1.5,1.5Z"/>
+</svg>

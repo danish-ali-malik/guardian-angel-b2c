@@ -1,0 +1,19 @@
+{
+    "name": "acf/gasocialsharing",
+    "title": "GA Social Sharing Icons",
+    "description": "Guardian Angel Social Sharing Icons",
+    "style": [ "file:./ga-scoial-sharing.css" ],
+    "js": [ "file:./ga-scoial-sharing.js" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-scoial-sharing"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-scoial-sharing.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

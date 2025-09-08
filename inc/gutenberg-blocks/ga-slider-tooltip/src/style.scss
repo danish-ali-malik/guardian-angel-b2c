@@ -1,0 +1,77 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-ga-ga-slider-tooltip {
+	background-color: #231f20;
+	color: #fff;
+	height: 636px;
+	margin-bottom: 0 !important;
+
+	.f-carousel__nav {
+		.f-button {
+			svg {
+				display: none;
+			}
+
+			&.is-next {
+				&::after {
+					content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/12/tooltip-slider-right-icon.png);
+				}
+			}
+
+			&.is-prev {
+				&::after {
+					content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/12/tooltip-slider-right-icon.png);
+				}
+			}
+		}
+	}
+
+	.f-carousel__dots {
+		bottom: 24px;
+		background: #231f20;
+		width: 100%;
+		max-width: 136px;
+		padding: 8px;
+		border-radius: 60px;
+
+		li,
+		li:hover {
+			opacity: 1;
+		}
+
+		li:not(:last-child) {
+			margin-right: 10px;
+		}
+
+		button {
+			width: 16px;
+			height: 16px;
+		}
+
+		.f-carousel__dot {
+			border: 2px solid #cc2027;
+			height: 16px;
+			width: 16px;
+			border-radius: 50%;
+			background: transparent;
+		}
+
+		.is-current {
+			.f-carousel__dot {
+				background: #cc2027;
+				border-radius: 50%;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.wp-block-ga-ga-slider-tooltip {
+		height: auto;
+	}
+}

@@ -1,0 +1,20 @@
+.ga-posts-by-category {
+    background: #231f20;
+    color: #fff;
+}
+
+.ga-posts-by-category.professional .title-top {
+    align-items: end !important;
+    margin-bottom: 24px;
+    display: flex;
+    color: #ffff;
+    justify-content: space-between;
+}
+
+.ga-posts-by-category.professional .wp-block-columns .wp-block-column.double {
+    flex-basis: 48%;
+}
+
+.ga-posts-by-category.professional .wp-block-columns .wp-block-column .wp-block-group.is-vertical h4 {
+    padding-bottom: 8px;
+}

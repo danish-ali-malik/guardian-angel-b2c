@@ -1,0 +1,18 @@
+{
+    "name": "acf/gaallproducts",
+    "title": "GA All products",
+    "description": "Guardian Angel All products block.",
+    "style": [ "file:./ga-all-products.css" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-all-products"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-all-products.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

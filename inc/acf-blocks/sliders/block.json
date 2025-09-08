@@ -1,0 +1,18 @@
+{
+    "name": "acf/sliders",
+    "title": "GA Sliders",
+    "description": "Guardian Angel Sliders 1-Hero, 2-Shop products",
+    "style": [ "file:./sliders-block.css" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["sliders", "hero-section", "shop-products"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "sliders.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

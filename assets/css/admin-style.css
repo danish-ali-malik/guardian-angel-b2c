@@ -1,0 +1,354 @@
+body.js.block-editor-page {
+    background: #F1F2F2;
+}
+
+.editor-styles-wrapper {
+    padding: 0;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block .link-block .btn {
+    width: fit-content;
+}
+
+.acf-menu-item-fields.acf-fields.-clear {
+    display: none !important;
+}
+
+.menu-item.menu-item-depth-0 .acf-menu-item-fields.acf-fields.-clear {
+    display: block !important;
+}
+
+.block-editor-block-list__block .testimonials {
+    color: #fff;
+}
+
+.block-editor-block-list__block .testimonials .container {
+    display: flex;
+}
+
+.wp-block-query .post-block {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5em;
+}
+
+.wp-block-query .post-block li {
+    width: 100%;
+    max-width: 50%;
+}
+
+.about-two-column .image-block .mobile-image {
+    display: none;
+}
+
+.professional .title-top h4,
+.professional .title-top p {
+    max-width: 48%;
+    width: 100%;
+}
+
+.professional .wp-block-columns,
+.solutions-section .wp-block-columns {
+    flex-wrap: wrap !important;
+    position: relative;
+    gap: 1em;
+}
+
+.professional .wp-block-columns .wp-block-column {
+    flex-basis: 22.35%;
+}
+
+.professional .wp-block-columns .wp-block-column:first-child {
+    flex-basis: 48%;
+}
+
+.professional .wp-block-columns .wp-block-column img,
+.solutions-section .wp-block-columns .wp-block-column img {
+    width: 100%;
+}
+
+.professional .wp-block-columns .wp-block-column .wp-block.is-vertical,
+.solutions-section .wp-block-columns .wp-block-column .wp-block.is-vertical {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    padding-left: 24px;
+}
+
+.professional .wp-block-ga-ga-buttons-link {
+    width: 100%;
+    text-align: center;
+}
+
+.solutions-section .wp-block-columns .wp-block-column {
+    flex-basis: 49%;
+}
+
+.solutions-section .wp-block-columns .wp-block-column figure.mobile-img {
+    display: none;
+}
+
+.wp-block-ga-ga-dynamic-background.our-mission {
+    height: 444px;
+}
+
+.featured-product .wp-block-cover {
+    min-height: 499px;
+}
+
+.featured-product .wp-block-cover h4 {
+    text-align: left;
+}
+
+.featured-product .wp-block-cover .wp-block-cover__background {
+    opacity: 0;
+}
+
+.featured-product .right-block .repeater-block {
+    gap: 0;
+    justify-content: space-between;
+    min-height: 237.5px;
+    position: relative;
+    width: 100%;
+}
+
+.featured-product .right-block {
+    flex-wrap: wrap !important;
+    gap: 0;
+    justify-content: space-between;
+}
+
+.featured-product .right-block .repeater-block figure {
+    bottom: 20px;
+    position: absolute;
+    right: 20px;
+    width: 125px;
+    z-index: 1;
+}
+
+.featured-product .right-block .repeater-block:first-child {
+    margin-bottom: 24px;
+}
+
+.featured-product .right-block .repeater-block:first-child figure {
+    bottom: 0;
+    right: 0;
+    top: 0;
+    width: 320px;
+}
+
+.profession-newsletter {
+    padding-bottom: 80px;
+    padding-top: 80px;
+}
+
+.profession-newsletter h4 {
+    margin-bottom: 32px;
+    text-align: center;
+    width: 100%;
+}
+
+.profession-newsletter .gform_wrapper {
+    width: 100%;
+}
+
+.profession-newsletter .gform_wrapper form {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 590px;
+    width: 100%;
+}
+
+.profession-newsletter .gform_wrapper form .gform_footer {
+    margin: 0;
+    padding: 0;
+}
+
+.profession-newsletter .gform_wrapper form input[type=email] {
+    border: 2px solid #636466;
+    border-radius: 4px;
+    color: #636466;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    min-width: 421px;
+    padding: 14.5px 16px;
+}
+
+.profession-newsletter .gform_wrapper form input[type=submit] {
+    background: #231f20;
+    border: 2px solid #231f20;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 0;
+    padding: 13px 43.5px;
+}
+
+.compare-device-hero,
+.featured-video-section,
+.toughness-test {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.compare-device-hero .wrapper-block {
+    margin: 0 auto;
+    max-width: 100%;
+    text-align: center;
+}
+
+.compare-device-section .compare-row-wrapper .wp-block-columns {
+    padding: 48px 0 32px;
+}
+
+.compare-device-hero .mobile-para {
+    display: none;
+}
+
+.featured-video-section .wp-block-columns {
+    flex-wrap: wrap !important;
+    gap: 1.5em;
+}
+
+.featured-video-section .wp-block-columns {
+    flex-basis: 47%;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/09/Rectangle-17.png);
+    background-position: 97% 50%;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container input,
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container select,
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container textarea {
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    color: #fff;
+    font-family: 'articulat-cf', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-bottom: 24px;
+    padding: 24px 32px;
+    width: 100%;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container input::placeholder,
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container select::placeholder,
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .ginput_container textarea::placeholder {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #fff;
+    font-family: 'articulat-cf', sans-serif;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .gfield_label {
+    display: none;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .gform_footer .gform_button {
+    background: linear-gradient(270deg, #fff 50%, #900000 0) 100%;
+    background-size: 200%;
+    border: none;
+    border-radius: 4px;
+    color: #231f20;
+    cursor: pointer;
+    font-family: 'articulat-cf', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    padding: 11px 49.32px;
+    transition: all .5s ease-out;
+}
+
+.toughness-test .wp-block-columns .wp-block-column .gform_wrapper form .gform_footer .gform_button:hover {
+    background-position: 0;
+    color: #fff;
+}
+
+.block-editor-block-list__layout .toughness-test .block-editor-block-list__block {
+    max-width: 98%;
+}
+
+.cta-headline {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.cta-headline .container {
+    align-items: center !important;
+}
+
+.device-hero .mobile {
+    display: none;
+}
+
+.wp-block-ga-ga-tooltip .main-block .description-box,
+.wp-block-ga-ga-tooltip .main-block .input-container {
+    z-index: 9;
+}
+
+@media screen and (max-width: 768px) {
+    .compare-device-hero .desktop-para {
+        display: none;
+    }
+
+    .compare-device-hero .mobile-para {
+        display: block;
+    }
+
+    .wp-block-query .post-block {
+        flex-wrap: wrap;
+    }
+
+    .wp-block-query .post-block li {
+        max-width: 100%;
+    }
+
+    .about-two-column .wp-block-columns {
+        flex-direction: column;
+    }
+
+    .about-two-column .image-block .desktop-image,
+    .solutions-section .wp-block-columns .wp-block-column figure.desktop-img {
+        display: none;
+    }
+
+    .about-two-column .image-block .mobile-image,
+    .solutions-section .wp-block-columns .wp-block-column figure.mobile-img {
+        display: block;
+    }
+
+    .professional .title-top h4,
+    .professional .title-top p {
+        max-width: 100%;
+    }
+
+    .solutions-section .wp-block-columns .magnet-mounting .wp-block-group.is-vertical {
+        position: static;
+        padding: 0 24px 24px;
+    }
+
+    .device-hero .desktop {
+        display: none;
+    }
+
+    .device-hero .mobile {
+        display: block;
+    }
+}

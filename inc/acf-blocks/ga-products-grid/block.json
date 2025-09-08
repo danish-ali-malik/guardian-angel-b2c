@@ -1,0 +1,19 @@
+{
+    "name": "acf/gaqueviewproductsgrid",
+    "title": "GA Quickview products grid",
+    "description": "Guardian Angel Quickview products grid block",
+    "style": [ "file:./ga-products-grid.css" ],
+    "script": [ "file:./ga-products-grid.js" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-products-grid"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-products-grid.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

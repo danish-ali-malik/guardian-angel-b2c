@@ -1,0 +1,19 @@
+{
+    "name": "acf/garesourcesvideos",
+    "title": "GA Resources Videos",
+    "description": "Guardian Angel Resources Videos to show How to Videos Section",
+    "style": [ "file:./ga-resources-videos.css" ],
+    "script": [ "file:./ga-resources-videos.js" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-resources-videos"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-resources-videos.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

@@ -1,0 +1,97 @@
+.vimeo-main {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.vimeo-main.alt {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.vimeo-main .title-top {
+    margin-bottom: 24px;
+    align-items: end;
+}
+
+.vimeo-main .title-top h4 {
+    width: 100%;
+    max-width: 48%;
+}
+
+.vimeo-main .title-top .btn {
+    margin-bottom: 8px;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slick-list {
+    padding: 0 13.5% 0 0 !important;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block {
+    margin-right: 16px;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block a .video-thumbnail {
+    width: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block a {
+    position: relative;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block a .video-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block a .video-icon .scale-animation {
+    animation: scaleAnimation 3s ease-in-out infinite;
+}
+
+@keyframes scaleAnimation {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block p span {
+    display: block;
+}
+
+.ga-vimeo-block .ga-vimeo-slider .slider-block p span:first-child {
+    font-weight: 600;
+}
+
+.ga-vimeo-block .slider-counter {
+    margin-top: 24px;
+}
+
+@media screen and (max-width: 768px) {
+    .ga-vimeo-block {
+        padding-left: 16px !important;
+    }
+
+    .vimeo-main .title-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5em;
+    }
+
+    .vimeo-main .title-top h4 {
+        max-width: 100%;
+    }
+
+    .ga-vimeo-block .ga-vimeo-slider .slick-list {
+        padding: 0 21% 0 0 !important;
+    }
+}

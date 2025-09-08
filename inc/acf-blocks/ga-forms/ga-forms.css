@@ -1,0 +1,215 @@
+.ga-forms label,
+.ga-forms .lost_password {
+    display: none !important;
+}
+
+.ga-forms .woocommerce p {
+    margin: 0;
+    padding: 0;
+}
+
+body .woocommerce form.login {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ga-forms .woocommerce form .woocommerce-form-row {
+    margin-bottom: 24px;
+}
+
+.ga-forms .woocommerce form {
+    border: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+}
+
+body .account-section .account-form form label {
+    display: none !important;
+}
+
+body .account-section .account-form form label.woocommerce-form__label {
+    display: inline-flex !important;
+    margin-top: 10px;
+}
+
+body .woocommerce form .form-row {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.ga-forms .woocommerce form input,
+.account-section .account-form form input.woocommerce-Input,
+.account-section .account-form form input.form-control {
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    color: #fff;
+    font-family: articulat-cf, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px !important;
+    padding: 24px 32px;
+    width: 100%;
+
+}
+
+.ga-forms .woocommerce form input::placeholder,
+.account-section .account-form form input.woocommerce-Input::placeholder,
+.account-section .account-form form input.form-control::placeholder {
+    font-family: articulat-cf, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #fff;
+}
+
+body .ga-forms form .show-password-input,
+body .account-section .account-form form .show-password-input {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.ga-forms .woocommerce form .button {
+    background: linear-gradient(270deg, #fff 50%, #900000 0) 100%;
+    background-size: 200%;
+    border: none;
+    border-radius: 4px;
+    color: #231f20;
+    cursor: pointer;
+    font-family: articulat-cf, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    padding: 11px 49.32px;
+    transition: all .5s ease-out;
+}
+
+.ga-forms .woocommerce form .button:hover {
+    background-position: 0;
+    color: #fff;
+}
+
+/** Account Page Style Start **/
+.account-section .wrapper-block h2 {
+    margin-bottom: 40px;
+}
+
+.account-section .account-form h2 {
+    margin-bottom: 24px;
+    font-size: 44px;
+    line-height: 44px;
+}
+
+.account-section .account-form .woocommerce-form-login {
+    border-bottom: 1px solid #fff;
+    border-radius: 0;
+    padding-bottom: 16px;
+    margin-bottom: 40px;
+    display: grid;
+}
+
+.account-section .account-form .woocommerce-form-login .lost_password {
+    order: 3;
+    margin-bottom: 24px;
+}
+
+.account-section .account-form .woocommerce-form-login .lost_password a {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    text-decoration: 1px underline !important;
+    text-underline-offset: 4px;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row.form-row-wide {
+    order: 1;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row {
+    order: 4;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row label {
+    display: inline-flex;
+    align-items: center;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"] {
+    margin-right: 16px;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    appearance: none;
+    border: 1px solid #fff;
+    border-radius: 4px;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"]::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    opacity: 0;
+    border-radius: 4px;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"]::after {
+    content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/10/check-mark.png);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+}
+
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"]:checked::before,
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"]:checked::after {
+    opacity: 1;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row input[type="checkbox"]:checked {
+    appearance: auto;
+}
+
+.account-section .account-form .woocommerce-form-login .form-row span,
+.account-section .account-form .ga-forms.ga-formsga_register p {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.account-section .account-form .button,
+.account-section .account-form .btn {
+    font-family: articulat-cf, sans-serif;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 500;
+    color: #231F20 !important;
+    padding: 12px 47px;
+    background: #fff;
+    border-color: #fff;
+}
+
+.account-section .account-form .btn {
+    margin-top: 24px;
+}
+
+.account-section .account-form .ga-forms.ga-formsga_register .form-group {
+    margin-bottom: 24px;
+}
+
+.account-section .account-form .ga-forms.ga-formsga_register p a {
+    text-decoration: underline !important;
+    text-underline-offset: 3px;
+}
+
+/** Account Page Style End **/

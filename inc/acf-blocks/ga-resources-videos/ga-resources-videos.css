@@ -1,0 +1,106 @@
+.ga-resource-videos {
+    background: #414042;
+    color: #fff;
+}
+
+.ga-resource-videos .videos-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4em;
+}
+
+.ga-resource-videos .list-block {
+    width: 100%;
+    max-width: 549px;
+    background: #231F20;
+    padding: 40px;
+}
+
+.ga-resource-videos .list-block .title-top h4 {
+    border-bottom: 1px solid #636466;
+    padding-bottom: 16px;
+}
+
+.ga-resource-videos .list-block .title-top p {
+    padding-top: 16px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.ga-resource-videos .list-block .ga-video-list {
+    width: 100%;
+    max-width: 320px;
+}
+
+.ga-resource-videos .list-block .ga-video-list p.copy-md {
+    margin-bottom: 12px;
+    margin-top: 16px;
+    display: inline-block;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li {
+    width: 100%;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li:not(:last-child) {
+    margin-bottom: 14px;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li .ga-video-title::before {
+    content: url(https://guardianangeldevices.com/wp-content/uploads/2024/12/red-plus-icon.svg);
+    margin-right: 16px;
+    padding-left: 8px;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li .ga-video-title.active-title::before {
+    content: url(https://guardianangeldevices.com/wp-content/uploads/2024/12/play-white-icon.svg);
+    padding-left: 0;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li .ga-video-title {
+    font-weight: 600;
+    text-decoration: underline !important;
+    text-underline-offset: 4px;
+    transition: .3s all ease-in-out;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li .ga-video-title:hover {
+    color: #cc2027;
+}
+
+.ga-resource-videos .list-block .ga-video-list ul li .ga-video-title.active-title {
+    padding: 14px;
+    background: #414042;
+    display: inline-block;
+    width: 100%;
+}
+
+.ga-resource-videos .ga-video-player {
+    width: 100%;
+    max-width: 639px;
+}
+
+@media screen and (max-width: 768px) {
+    .ga-resource-videos .videos-wrapper {
+        flex-direction: column;
+        gap: 0;
+        position: relative;
+    }
+
+    .ga-resource-videos .list-block {
+        max-width: 100%;
+        padding: 48px 24px;
+    }
+
+    .ga-resource-videos .ga-video-player {
+        max-width: 100%;
+        /* position: absolute;
+        top: 50%;
+        left: 50%;
+        display: none;
+        transform: translate(-50%, -50%);
+        background: #414042;
+        height: 100%; */
+    }
+}

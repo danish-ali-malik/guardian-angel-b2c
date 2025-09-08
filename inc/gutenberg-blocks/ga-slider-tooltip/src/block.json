@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ga/ga-slider-tooltip",
+	"version": "0.1.0",
+	"title": "Ga slider Tooltip",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "GA custom slider tooltip block",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"textdomain": "ga-slider-tooltip",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

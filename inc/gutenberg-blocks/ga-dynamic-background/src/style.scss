@@ -1,0 +1,132 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-ga-ga-dynamic-background {
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-color: #f1f2f2;
+
+	.wrapper-block {
+		width: 100%;
+		max-width: 49%;
+	}
+
+	&.profession-hero {
+		display: flex;
+		align-items: end;
+		min-height: 560px;
+		padding-bottom: 80px;
+
+		.wrapper-block {
+			max-width: 65%;
+
+			p {
+				width: 100%;
+				max-width: 67%;
+			}
+		}
+	}
+
+	&.resources-hero {
+		min-height: 500px;
+		min-height: 500px;
+		align-items: end;
+		display: flex;
+		padding-bottom: 80px;	
+	}
+
+	&.featured-block {
+
+		h2,
+		p {
+			margin-bottom: 40px;
+		}
+	}
+
+	&.magnet-mounting {
+		min-height: 478px;
+		padding: 88px 0;
+		display: flex;
+		align-items: end;
+
+		.wrapper-block {
+
+			p {
+				width: 100%;
+				max-width: 85%;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1100px) {
+	.wp-block-ga-ga-dynamic-background {
+		.wrapper-block {
+			max-width: 62%;
+		}
+
+		&.profession-hero {
+
+			.wrapper-block {
+				max-width: 85%;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.wp-block-ga-ga-dynamic-background {
+		&.featured-block {
+			height: 569px;
+			display: flex;
+			align-items: end;
+
+			.wrapper-block {
+				text-align: center;
+
+				h2,
+				p {
+					margin-bottom: 16px;
+				}
+			}
+		}
+
+		&.profession-hero {
+			padding-bottom: 48px;
+
+			.wrapper-block {
+				max-width: 100%;
+
+				p {
+					max-width: 100%;
+				}
+			}
+		}
+
+		&.resources-hero {
+			min-height: 600px;
+			padding-bottom: 48px;
+		}
+
+		.wrapper-block {
+			max-width: 100%;
+		}
+
+		&.magnet-mounting {
+			min-height: 600px;
+			padding: 0 0 48px;
+			display: flex;
+			align-items: end;
+
+			.wrapper-block {
+				p {
+					max-width: 100%;
+				}
+			}
+		}
+	}
+}

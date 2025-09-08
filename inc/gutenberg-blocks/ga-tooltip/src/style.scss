@@ -1,0 +1,115 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.ga-tooltip-main {
+	gap: 0;
+}
+
+.wp-block-ga-ga-tooltip {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	background-color: #f5f5f5;
+	box-sizing: border-box;
+	position: relative;
+
+	.img-block {
+		width: 100%;
+
+		img {
+			width: 100%;
+			display: block;
+		}
+	}
+
+	.border-box {
+		border: 2px solid #fff;
+		height: 24px;
+		width: 24px;
+		border-radius: 50%;
+		cursor: pointer;
+
+		&.selected {
+			background: #CC2027;
+		}
+
+		.description-box {
+			background: #fff;
+			color: #231f20;
+			width: 100%;
+			min-width: 232px;
+			margin-top: 60px;
+			padding: 16px;
+			border-radius: 4px;
+			cursor: auto;
+			z-index: 2;
+			position: inherit;
+
+			.close-btn {
+				float: right;
+				display: inline-flex;
+				cursor: pointer;
+			}
+
+			p {
+				margin-bottom: 8px;
+				margin-top: 0;
+
+				&.font-demi {
+					margin-top: 10px;
+				}
+			}
+
+			a.underline {
+				margin-top: 5px;
+				font-weight: 600;
+				color: #231F20;
+				font-family: 'articulat-cf', sans-serif;
+				text-decoration-color: #231F20;
+				text-underline-offset: 4px;
+				display: inline-block;
+
+				&:hover {
+					color: #CC2027;
+				}
+			}
+
+			.edit-btn {
+				background: transparent;
+				border: none;
+				text-decoration: underline;
+				text-decoration-color: #231F20;
+				padding: 0;
+				float: right;
+				font-weight: 600;
+				color: #231F20;
+				font-family: 'articulat-cf', sans-serif;
+				margin-top: 5px;
+				text-underline-offset: 4px;
+			}
+		}
+	}
+}
+
+
+@media screen and (max-width: 992px) {
+	.ga-tooltip-main {
+		flex-direction: column;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.wp-block-ga-ga-tooltip {
+		.border-box {
+			.description-box {
+				margin-top: 0;
+				margin-left: -20px;
+			}
+		}
+	}
+
+}

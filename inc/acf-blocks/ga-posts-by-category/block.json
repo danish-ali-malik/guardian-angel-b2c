@@ -1,0 +1,19 @@
+{
+    "name": "acf/gapostsbycategory",
+    "title": "GA Posts by category",
+    "description": "Guardian Angel Posts by category",
+    "style": [ "file:./ga-posts-by-category.css" ],
+    "script": [ "file:./ga-posts-by-category.js" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-posts-by-category"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-posts-by-category.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

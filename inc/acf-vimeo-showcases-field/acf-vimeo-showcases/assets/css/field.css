@@ -1,0 +1,6 @@
+/**
+ * Included when fields of this type are rendered for editing by publishers.
+ */
+ .acf-field-vimeo-showcases .setting-font-size {
+    color: green;
+}

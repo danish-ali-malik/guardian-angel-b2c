@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "ga/ga-tooltip",
+    "version": "0.1.0",
+    "title": "GA ToolTip",
+    "category": "guardian-angel",
+    "icon": "smiley",
+    "description": "Block with dynamic image upload and border boxes.",
+    "attributes": {
+        "imageUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "borderData": {
+            "type": "array",
+            "default": []
+        },
+        "ga-tooltip-desktop-width": {
+            "type": "string",
+            "default": "100"
+        },
+        "ga-tooltip-desktop-width-unit": {
+            "type": "string",
+            "default": "%"
+        },
+        "ga-tooltip-desktop-height": {
+            "type": "string",
+            "default": ""
+        },
+        "ga-tooltip-desktop-height-unit": {
+            "type": "string",
+            "default": "px"
+        },
+        "ga-tooltip-mobile-width": {
+            "type": "string",
+            "default": "100"
+        },
+        "ga-tooltip-mobile-width-unit": {
+            "type": "string",
+            "default": "%"
+        },
+        "ga-tooltip-mobile-height": {
+            "type": "string",
+            "default": ""
+        },
+        "ga-tooltip-mobile-height-unit": {
+            "type": "string",
+            "default": "px"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "ga-tooltip",
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./index.css",
+    "style": "file:./style-index.css",
+    "viewScript": "file:./view.js"
+}

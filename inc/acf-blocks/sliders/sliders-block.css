@@ -1,0 +1,520 @@
+.hero {
+    display: flex;
+    align-items: end;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 899px;
+}
+
+.hero.background_image {
+    height: 900px;
+}
+
+.hero .hero-wrapper {
+    margin-bottom: 80px;
+    max-width: 645px;
+    width: 100%;
+    height: 418px;
+    overflow: hidden;
+}
+
+.hero .hero-wrapper .hero-slider .slick-arrow {
+    display: none !important
+}
+
+.hero .hero-wrapper .hero-slider .hero-text {
+    color: #fff
+}
+
+.hero .hero-wrapper .hero-slider .hero-text h2 {
+    padding-bottom: 9px
+}
+
+.hero .hero-wrapper .hero-slider .hero-text p {
+    padding-bottom: 15px;
+    padding-right: 100px
+}
+
+.hero .hero-wrapper .hero-slider .hero-text .btn-wrapper {
+    padding-bottom: 24px
+}
+
+.hero .hero-wrapper .progress {
+    background-color: hsla(0, 0%, 85%, .3);
+    height: 4px;
+    max-width: 432px;
+    width: 100%
+}
+
+.hero .hero-wrapper .progress .hero-progress-bar {
+    background-color: #D9D9D9;
+    border-right: 1px solid hsla(0, 0%, 85%, .3);
+    height: 100%;
+    transition: width .5s ease-in-out;
+    width: 0
+}
+
+.ga-hero-background-video .ga-youtube-background,
+.ga-hero-background-video .ga-hero-viemo-background {
+    position: static !important;
+}
+
+.ga-hero-background-video .ga-youtube-background iframe,
+.ga-hero-background-video .ga-hero-viemo-background iframe {
+    top: 157px !important;
+}
+
+.admin-bar .ga-hero-background-video .ga-youtube-background iframe,
+.admin-bar .ga-hero-background-video .ga-hero-viemo-background iframe {
+    top: 189px !important;
+    height: 1081px !important;
+}
+
+.background_mp4 .ga-hero-background-video {
+    position: absolute;
+    top: 157px;
+    width: 100%;
+    height: 900px;
+    overflow: hidden;
+}
+
+.background_mp4 .ga-hero-background-video .ga-hero-video-background-mobile {
+    display: none;
+}
+
+.admin-bar .background_mp4 .ga-hero-background-video {
+    top: 189px;
+}
+
+.ga-hero-background-video.background_mp4 .ga-hero-video-background {
+    width: 100%;
+    height: 100%;
+}
+
+.block-editor-block-list__layout .block-editor-block-list__block {
+    max-width: 100%;
+}
+
+.block-editor-block-list__layout .block-editor-block-list__block .hero {
+    padding: 30px;
+}
+
+.block-editor-block-list__layout .block-editor-block-list__block .hero .btn-wrapper .btn {
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 24px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    border: 2px solid #fff;
+    color: #fff;
+    background: transparent;
+    transition: transform 0.5s cubic-bezier(0.33, 1, 0.68, 1);
+    display: inline-block;
+    text-decoration: none;
+}
+
+.block-editor-block-list__layout .block-editor-block-list__block .hero .btn-wrapper .btn:hover {
+    background: #fff;
+    color: #231F20;
+}
+
+
+/* Product Category Slider Styles Start */
+
+.products-slider {
+    position: relative;
+}
+
+.products-slider h4 {
+    margin-bottom: 24px;
+}
+
+.products-slider.bg-black h4 {
+    color: #fff;
+}
+
+.products-slider .slider-wrapper .slick-list {
+    padding: 0 20% 0 0 !important;
+}
+
+.products-slider.bg-black .slider-wrapper .slick-list {
+    padding: 0 5% 0 0 !important;
+}
+
+body .ga-vimeo-block .ga-vimeo-slider .slick-list {
+    padding: 0 8% 0 0 !important;
+}
+
+.products-slider .slider-wrapper .slick-track {
+    display: flex;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item,
+.products-slider.onlyproducts .slider-wrapper .slider-item {
+    background: #fff;
+    margin-right: 16px;
+    padding: 40px 30px 24px;
+    height: inherit !important;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .img-block,
+.products-slider.onlyproducts .slider-wrapper .slider-item .img-block {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .img-block img,
+.products-slider.onlyproducts .slider-wrapper .slider-item .img-block img {
+    width: 240px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block {
+    width: 100%;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block h4,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block h4 {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block p,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block p {
+    margin-bottom: 10px;
+    color: #636466;
+    font-weight: 500;
+    width: 100%;
+    max-width: 84%;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block .review-block,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block .review-block {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block .review-block .total-reviews,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block .review-block .total-reviews {
+    margin-left: 3px;
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 500;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block .link-block,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block .link-block {
+    margin-top: 23.5px;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item-bg .content-block .link-block {
+    margin-top: 33.5px;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item .content-block .link-block .btn,
+.products-slider.onlyproducts .slider-wrapper .slider-item .content-block .link-block .btn {
+    width: 100%;
+    text-align: center;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item-bg,
+.products-slider.onlyproducts .slider-wrapper .slider-item-bg {
+    align-items: end;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex !important;
+    height: 100%;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item-bg .content-block h4 {
+    color: #fff;
+    width: 100%;
+    max-width: 84%;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item-bg .content-block .btn {
+    background: linear-gradient(to left, transparent 50%, #fff 50%) right;
+    background-size: 200%;
+    color: #fff;
+    border-color: #fff;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-item-bg .content-block .btn:hover {
+    color: #231F20;
+    background-position: left;
+}
+
+.products-slider .slider-wrapper .slider-counter {
+    margin-top: 24px;
+    display: inline-block;
+}
+
+.products-slider.bothcategorybackground .slider-wrapper .slider-counter span,
+.products-slider.onlyproducts .slider-wrapper .slider-counter span {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+/* OnlyCategory Slider Styles Start */
+
+.products-slider.onlycategory .slider-wrapper .slider-item {
+    margin-right: 16px;
+}
+
+.products-slider.onlycategory h5,
+.products-slider.onlycategory .slider-wrapper .slider-counter {
+    color: #fff;
+}
+
+.products-slider.onlycategory .slider-wrapper .slider-counter span svg path {
+    fill: #fff;
+}
+
+.products-slider.onlycategory .slider-wrapper .slider-item {
+    height: 100%;
+    padding: 24px;
+    display: flex;
+    align-items: end;
+    min-height: 243px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.products-slider.onlycategory .slider-wrapper .slider-item .content-block {
+    color: #fff;
+    width: 100%;
+    max-width: 196px;
+}
+
+.products-slider.onlycategory .slider-wrapper .slider-item .content-block h4 {
+    margin-bottom: 10px;
+    line-height: 38px;
+    /* word-wrap: break-word; */
+}
+
+/* OnlyCategory Slider Styles End */
+
+/* Testimonials Slider Styles Start */
+
+.testimonials {
+    color: #fff;
+}
+
+.testimonials .container {
+    display: flex;
+}
+
+.testimonials .left-block {
+    width: 100%;
+    max-width: 31.7%;
+    margin-right: 25px;
+}
+
+.testimonials .left-block h3 {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.testimonials .left-block .review-block {
+    margin-top: 8px;
+    margin-bottom: 38px;
+}
+
+.testimonials .left-block .testimonial-counter {
+    margin-top: 38px;
+    display: inline-block;
+}
+
+.testimonials .left-block .testimonial-counter svg path {
+    fill: #fff;
+}
+
+.testimonials .testimonial-slider {
+    width: 100%;
+    max-width: 59%;
+}
+
+.testimonials .testimonial-slider .testimonial-slide h2,
+.testimonials .testimonial-slider .testimonial-slide p.h6 {
+    margin-bottom: 24px;
+}
+
+.testimonials .testimonial-slider .testimonial-slide p.h6 {
+    width: 100%;
+    max-width: 668px;
+}
+
+/* Testimonials Slider Styles End */
+
+.slider-counter,
+.testimonial-counter {
+    cursor: pointer;
+}
+
+/* Product Category Slider Styles End */
+
+@media screen and (min-width: 2240px) {
+    .products-slider .slider-wrapper {
+        width: 100%;
+        max-width: 1342px;
+        padding: 0 15px !important;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-width: 1921px) {
+
+    .background_mp4 .ga-hero-background-video .ga-hero-video-background {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 1196px) {
+    .products-slider.bg-black .slider-wrapper .slick-list {
+        padding: 0 2% 0 0 !important;
+    }
+}
+
+@media screen and (max-width: 1123px) {
+    .products-slider.bg-black .slider-wrapper .slick-list {
+        padding: 0 20% 0 0 !important;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .testimonials .container {
+        justify-content: space-between;
+    }
+
+    .testimonials .left-block {
+        margin-right: 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero {
+        height: 560px;
+    }
+
+    .hero.background_image {
+        height: 557px;
+    }
+
+    .hero .hero-wrapper {
+        margin-bottom: 48px;
+        padding-left: 8px;
+        padding-right: 8px;
+        height: 250px;
+    }
+
+    .hero .hero-wrapper .hero-slider .hero-text h2 {
+        width: 100%;
+        max-width: 80%;
+        padding-bottom: 16px;
+    }
+
+    .hero .hero-wrapper .hero-slider .hero-text p {
+        padding-right: 10px;
+        padding-bottom: 16px;
+    }
+
+    .hero .hero-wrapper .hero-slider .hero-text .btn-wrapper {
+        padding-bottom: 16px;
+    }
+
+    .products-slider h4 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .products-slider .slider-wrapper {
+        padding-left: 16px !important;
+    }
+
+    .products-slider .slider-wrapper .slick-list {
+        padding: 0 8% 0 0 !important;
+    }
+
+    .products-slider.bg-black .slider-wrapper .slick-list {
+        padding: 0 30% 0 0 !important;
+    }
+
+    .testimonials .container {
+        flex-direction: column-reverse;
+    }
+
+    .testimonials .testimonial-slider {
+        margin-bottom: 24px;
+    }
+
+    .testimonials .left-block,
+    .testimonials .testimonial-slider {
+        max-width: 100%;
+    }
+
+    .products-slider.onlycategory .slider-wrapper .slider-item {
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .ga-hero-background-video .ga-youtube-background iframe,
+    .ga-hero-background-video .ga-hero-viemo-background iframe {
+        top: 220px !important;
+        height: 560px !important;
+    }
+
+    .background_mp4 .ga-hero-background-video {
+        top: 176px;
+        height: 560px;
+    }
+
+    .admin-bar .background_mp4 .ga-hero-background-video {
+        top: 222px;
+    }
+
+    .background_mp4 .ga-hero-background-video .ga-hero-video-background,
+    .ga-hero-background-video .ga-youtube-background,
+    .ga-hero-background-video .ga-hero-viemo-background {
+        display: none;
+    }
+
+    .background_mp4 .ga-hero-background-video .ga-hero-video-background-mobile,
+    .ga-hero-background-video .ga-youtube-background-mobile,
+    .ga-hero-background-video .ga-hero-viemo-background-mobile {
+        display: block !important;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .products-slider.bothcategorybackground .slider-wrapper .slider-item,
+    .products-slider.onlyproducts .slider-wrapper .slider-item {
+        padding: 40px 15px 30px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .hero .hero-wrapper {
+        height: 314px;
+    }
+
+    .background_mp4 .ga-hero-background-video .ga-hero-video-background-mobile,
+    .ga-hero-background-video .ga-youtube-background-mobile,
+    .ga-hero-background-video .ga-hero-viemo-background-mobile {
+        width: auto;
+    }
+}
+
+
+
+/* Hero Slider Styles End */

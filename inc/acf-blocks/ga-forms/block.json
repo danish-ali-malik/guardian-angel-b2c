@@ -1,0 +1,19 @@
+{
+    "name": "acf/gacustomforms",
+    "title": "GA Custom Forms",
+    "description": "Guardian Angel Custom forms such as logi form.",
+    "style": [ "file:./ga-forms.css" ],
+    "script": [ "file:./ga-forms.js" ],
+    "category": "guardian-angel",
+    "icon": "slides",
+    "keywords": ["ga-forms"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "ga-forms.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "jsx": false
+    }
+}

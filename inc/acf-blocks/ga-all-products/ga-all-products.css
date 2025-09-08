@@ -1,0 +1,377 @@
+.product-swatches .top-block,
+.product-swatches .top-block .right-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-swatches .top-block h4 {
+    width: 100%;
+    max-width: 40%;
+}
+
+.product-swatches .top-block .right-block .dropbtn,
+.product-swatches .top-block .right-block .ga-all-product-clear-filters {
+    font-family: 'articulat-cf', sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+    color: #231F20;
+    padding: 12px 16px;
+    border: 2px solid #231F20;
+    border-radius: 4px;
+    cursor: pointer;
+    background: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.product-swatches .top-block .right-block .dropbtn span {
+    font-size: 0;
+    line-height: 0;
+}
+
+.product-swatches .top-block .right-block .filters-block .dropbtn {
+    padding-right: 32px;
+    margin-right: 24px;
+}
+
+.product-swatches .top-block .right-block .ga-all-product-clear-filters {
+    margin-right: 24px;
+}
+
+.product-swatches .top-block .right-block .filters-block .dropbtn span {
+    margin-right: 16px;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropdown.active .dropbtn span {
+    transform: rotate(180deg);
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropbtn {
+    padding-left: 25px;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropbtn span,
+.product-swatches .top-block .right-block .ga-all-product-clear-filters .ga-clear-filters-icon {
+    transition: .3s all ease-in-out;
+    margin-left: 16px;
+    font-size: 0;
+    line-height: 0;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropdown {
+    position: relative;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropdown-menu {
+    position: absolute;
+    background: #fff;
+    border: 2px solid #231F20;
+    border-radius: 4px;
+    width: 100%;
+    min-width: 183px;
+    right: 0;
+    padding: 16px 16px 16px 32px;
+    text-align: right;
+    z-index: 1;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropdown-menu a {
+    display: block;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.product-swatches .top-block .right-block .ga-sort-filter-dropdown .dropdown-menu a:not(:last-child) {
+    margin-bottom: 8px;
+}
+
+.product-swatches .product-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em 1em;
+}
+
+.product-swatches .product-wrapper .product-item {
+    flex-basis: 32.5%;
+    background: #fff;
+    padding: 85px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.product-swatches .product-wrapper .product-item .img-block {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.product-swatches .product-wrapper .product-item p {
+    color: #636466;
+}
+
+.product-swatches .product-wrapper .product-item .link-block a {
+    margin-top: 32px;
+    width: 100%;
+    text-align: center;
+}
+
+.product-swatches .product-wrapper .product-item-bg {
+    background-image: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/09/product-card-bg.webp);
+    flex-basis: 32.5%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: end;
+    padding: 24px;
+}
+
+.product-swatches .product-wrapper .product-item-bg .content-block {
+    color: #fff;
+    width: 100%;
+}
+
+.product-swatches .product-wrapper .review-block {
+    display: flex;
+    align-items: center;
+}
+
+.product-swatches .product-wrapper .review-block .total-reviews {
+    margin-left: 3px;
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 500;
+}
+
+.product-swatches .product-wrapper .product-item-bg .content-block .link-title,
+.product-swatches .product-wrapper .product-item .content-block .link-title {
+    font-size: 44px;
+    line-height: 44px;
+    font-weight: bold;
+    display: inline-block;
+    font-family: 'zuume-edge', sans-serif;
+}
+
+.product-swatches .product-wrapper .product-item-bg .content-block .link-block a {
+    margin-top: 32px;
+    width: 100%;
+    text-align: center;
+    border-color: #fff;
+}
+
+.product-swatches .top-block .right-block .filters-block.open .dropbtn {
+    background: #231F20;
+    color: #fff;
+}
+
+.product-swatches .top-block .right-block .filters-block.open .dropbtn span svg path {
+    stroke: #fff;
+}
+
+.product-swatches .product-block {
+    padding: 34px 47px;
+    background: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    position: relative;
+    gap: 4em;
+}
+
+.product-swatches .product-block .close-icon {
+    position: absolute;
+    right: 13px;
+    top: 14px;
+    cursor: pointer;
+}
+
+.product-swatches .product-block .ga-product-search {
+    width: 100%;
+    max-width: 260px;
+}
+
+.product-swatches .product-block .ga-product-search input {
+    border: 2px solid #636466;
+    border-radius: 4px;
+    height: 46px;
+    width: 100%;
+    padding: 0 16px;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.product-swatches .product-block .ga-product-search input::placeholder {
+    color: #636466;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.product-swatches .product-block .ga-product-colors {
+    width: 100%;
+    max-width: 172px;
+}
+
+.product-swatches .product-block .ga-product-colors .multi-check-colors input[type="checkbox"] {
+    border: 1px solid #231F20;
+}
+
+.product-swatches .product-block .ga-product-colors input[type="checkbox"] {
+    position: relative !important;
+    cursor: pointer;
+    height: 31px;
+    width: 31px;
+    margin-right: 12px;
+    appearance: none;
+    border-radius: 50%;
+}
+
+.product-swatches .product-block .ga-product-colors input[type="checkbox"]:before,
+.product-swatches .product-block .ga-product-colors input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    height: 31px;
+    width: 31px;
+}
+
+.product-swatches .product-block .ga-product-colors input[type="checkbox"]:checked::after {
+    content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/09/tick-icon-white.png);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    line-height: 0;
+}
+
+.product-swatches .product-block .product-input input[type="checkbox"] {
+    /* position: relative !important; */
+    cursor: pointer;
+    height: 25px;
+    width: 25px;
+    margin-right: 12px;
+    border-radius: 0 !important;
+    border: 2px solid #414042 !important;
+    appearance: none;
+    padding: 0;
+}
+
+/* .product-swatches .product-block .product-input input[type="checkbox"]:before,
+.product-swatches .product-block .product-input input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 21px;
+    width: 21px;
+    border: 2px solid #414042;
+} */
+
+.product-swatches .product-block .product-input input[type="checkbox"]:checked::after {
+    content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/09/tick-icon.png);
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    line-height: 0;
+    width: 25px;
+    height: 26px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.product-swatches .product-block .product-input .category-item,
+.product-swatches .product-block .product-input .device-item,
+.product-swatches .product-block .ga-product-colors .color-item {
+    display: flex;
+    align-items: center;
+}
+
+.product-swatches .product-block .product-input .category-item {
+    position: relative;
+}
+
+.product-swatches .product-block .product-input .category-item:not(:last-child),
+.product-swatches .product-block .product-input .device-item:not(:last-child),
+.product-swatches .product-block .ga-product-colors .color-item:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.product-swatches .product-block .product-input label,
+.product-swatches .product-block .ga-product-colors label {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+    color: #000;
+}
+
+.product-swatches .product-block .ga-product-device-type {
+    width: 100%;
+    max-width: 181px;
+}
+
+.product-swatches .product-block .ga-product-categories {
+    width: 100%;
+    max-width: 248px;
+}
+
+.product-swatches .load-more-block {
+    margin-top: 32px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1313px) {
+
+    .product-swatches .product-wrapper .product-item,
+    .product-swatches .product-wrapper .product-item-bg {
+        flex-basis: 31.5%;
+    }
+}
+
+@media screen and (max-width: 860px) {
+
+    .product-swatches .product-wrapper .product-item,
+    .product-swatches .product-wrapper .product-item-bg {
+        flex-basis: 48%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .product-swatches .product-wrapper .product-item,
+    .product-swatches .product-wrapper .product-item-bg {
+        flex-basis: 100%;
+        padding-top: 32px;
+    }
+
+    .product-swatches .product-wrapper .product-item-bg {
+        height: 500px;
+    }
+
+    .product-swatches .top-block {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5em;
+    }
+
+    .product-swatches .top-block h4 {
+        max-width: 100%;
+    }
+
+    .product-swatches .top-block .right-block .filters-block .dropbtn,
+    .product-swatches .top-block .right-block .ga-all-product-clear-filters {
+        margin-right: 16px;
+    }
+
+    .product-swatches .product-block {
+        flex-direction: column;
+        padding-left: 16px;
+        padding-right: 16px;
+        gap: 2em;
+    }
+}

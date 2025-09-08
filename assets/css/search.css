@@ -1,0 +1,163 @@
+body h4 {
+    font-family: zuume-edge, sans-serif !important;
+}
+
+.search-results article {
+    border-top: 1px solid #636466;
+    padding-top: 16px;
+    display: flex;
+    gap: 4em;
+}
+
+.search-results article:not(:last-child) {
+    padding-bottom: 64px;
+}
+
+.search-results article .entry-summary {
+    width: 100%;
+    max-width: 81%;
+}
+
+.search-results article .entry-summary footer {
+    margin-top: 5px;
+}
+
+.search-results .site-main article p a {
+    font-weight: 600;
+    text-decoration: underline !important;
+    text-underline-offset: 3.5px;
+    text-transform: capitalize;
+}
+
+.search-results article .search-post-thumbnail {
+    width: 100%;
+    max-width: 19.5%;
+}
+
+.search-results article .search-post-thumbnail img {
+    width: 100%;
+    height: 100%;
+}
+
+.search-signup {
+    text-align: center;
+}
+
+.search-signup h4 {
+    margin-bottom: 40px;
+}
+
+.search-signup form input {
+    border: 2px solid #636466;
+    border-radius: 4px;
+    color: #636466;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    min-width: 421px;
+    padding: 14.5px 16px;
+    margin-right: 13px;
+}
+
+.search-signup form input::placeholder {
+    color: #636466;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.search-signup form .search-submit {
+    background: linear-gradient(270deg, #231f20 50%, #900000 0) 100%;
+    background-size: 200%;
+    border: 2px solid #231f20;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 0;
+    padding: 13px 43.5px;
+    transition: all .5s ease-in-out;
+}
+
+.search-signup form .search-submit:hover {
+    background-position: 0;
+    border-color: #900000;
+}
+
+.ga-search-page-tabs {
+    border-bottom: 1px solid #636466;
+    padding-top: 24px;
+    padding-bottom: 32px;
+}
+
+.ga-search-page-tabs .ga-search-page-tabs__inner {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ga-search-page-tabs .ga-search-page-tabs__inner .ga-search-page-tabs__tab a {
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 700;
+    font-family: zuume-edge, sans-serif;
+    padding-bottom: 8px;
+}
+
+.ga-search-page-tabs .ga-search-page-tabs__inner .ga-search-page-tabs__tab a.ga-search-page-tabs__tab-link--active {
+    border-bottom: 1px solid #900000;
+}
+
+.ga-search-page-tabs .ga-search-page-tabs__inner .ga-search-page-tabs__tab:not(:last-child) {
+    margin-right: 40px;
+}
+
+.posts-navigation .nav-links {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+}
+
+.posts-navigation .nav-links .nav-next a::before {
+    content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/10/left-arrow.svg);
+    margin-right: 5px;
+}
+
+.posts-navigation .nav-links .nav-previous a::after {
+    content: url(https://www.guardianangeldevices.com/wp-content/uploads/2024/10/svgviewer-output.svg);
+    margin-left: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    .search-results article {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+    .search-results article .entry-header,
+    .search-results article .entry-summary {
+        max-width: 100%;
+    }
+
+    .search-signup form input {
+        margin-right: 0;
+        margin-bottom: 16px;
+        width: 100%;
+        min-width: auto;
+    }
+
+    .search-signup form .search-submit {
+        width: 100%;
+    }
+
+    .search-results article .search-post-thumbnail {
+        max-width: 47%;
+    }
+
+    .search-results article .search-post-thumbnail img {
+        width: 250px;
+        height: 250px;
+    }
+}

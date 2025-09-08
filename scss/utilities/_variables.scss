@@ -1,0 +1,55 @@
+$enable-caret: false;
+
+// Fonts Fallback
+$typographic-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+
+// Fonts
+$body_font: 'whatever', Arial, serif, $typographic-font-family; 
+$font_awesome: 'Font Awesome 5 Free';
+
+// Color pallets
+$transparent: rgba(0, 0, 0, 0);
+$ga-white: #fff;
+$ga-black: #231F20;
+$ga-crismon: #CC2027;
+$ga-red: #900000;
+$ga-grey5: #F1F2F2;
+$ga-grey20: #D1D3D4;
+$ga-grey75: #636466;
+$ga-grey90: #414042;
+
+
+$theme-colors: ( //   primary: $highland_red,
+    //   secondary: $blue_new_stroy,
+    //   success: $purple_pride,
+    //   warning: $yellow_liberation,
+    //   danger: $blaze_red,
+    //   light: $birch,
+    //   dark: $dark_deep_hollow
+) !default;
+
+$colors: () !default;
+
+$colors: map-merge(( //
+        "ga-white": $ga-white,
+        "ga-black": $ga-black,
+        "ga-crismon": $ga-crismon,
+        "ga-red": $ga-red,
+        "ga-grey5": $ga-grey5,
+        "ga-grey20": $ga-grey20,
+        "ga-grey75": $ga-grey75,
+        "ga-grey90": $ga-grey90,
+    ),
+    $colors);
+
+$theme-colors: map-merge(( //
+        "ga-white": $ga-white,
+        "ga-black": $ga-black,
+        "ga-crismon": $ga-crismon,
+        "ga-red": $ga-red,
+        "ga-grey5": $ga-grey5,
+        "ga-grey20": $ga-grey20,
+        "ga-grey75": $ga-grey75,
+        "ga-grey90": $ga-grey90,
+    ),
+    $theme-colors);
